@@ -1,3 +1,3 @@
-# MerlinJS!
+# Merlin Chat!
 ## The Javascript Jabber Client
 
